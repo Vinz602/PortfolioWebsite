@@ -6,7 +6,7 @@ category: "Deep Learning"
 tags: ["Python", "PyTorch", "Knowledge Distillation", "EfficientNet", "Computer Vision", "Research"]
 date: "2026-01-01"
 featured: true
-image: "/images/projects/placeholder.svg"
+image: "/images/projects/knowledge-distillation-efficientnet.jpg"
 githubUrl: "https://github.com/Vinz602/KnowledgeDistillationOnEfficientNet"
 ---
 

@@ -87,6 +87,7 @@
 
 .infoCard a {
   font-weight: 600;
+  overflow-wrap: anywhere;
   transition: color var(--transition-fast);
 }
 

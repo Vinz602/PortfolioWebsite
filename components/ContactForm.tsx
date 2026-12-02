@@ -62,7 +62,7 @@ export default function ContactForm({ onSubmit }: ContactFormProps) {
       setSubmitSuccess(true);
       setFormData({ name: '', email: '', subject: '', message: '' });
     } catch (error) {
-      setSubmitError('Failed to send message. Please try again or contact me directly at vincent.atmadjaya@example.com');
+      setSubmitError('Failed to send message. Please try again or contact me directly at vincent.atmadjaya@binus.ac.id');
     } finally {
       setIsSubmitting(false);
     }

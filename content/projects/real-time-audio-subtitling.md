@@ -6,7 +6,7 @@ category: "Deep Learning"
 tags: ["Python", "Whisper", "Audio Processing", "Real-Time", "DSP", "Threading", "Tkinter"]
 date: "2024-11-01"
 featured: true
-image: "/images/projects/placeholder.svg"
+image: "/images/projects/real-time-audio-subtitling.jpg"
 githubUrl: "https://github.com/Vinz602/Real-Time-Live-Audio-Subtitling-System"
 ---
 

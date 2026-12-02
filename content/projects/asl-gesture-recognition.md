@@ -6,7 +6,7 @@ category: "Computer Vision"
 tags: ["Python", "TensorFlow", "Keras", "CNN", "OpenCV", "React", "Real-Time", "Accessibility"]
 date: "2024-10-25"
 featured: true
-image: "/images/projects/placeholder.svg"
+image: "/images/projects/asl-gesture-recognition.jpg"
 githubUrl: "https://github.com/saaaileen/Computer-Vision-Project"
 demoUrl: "https://computer-vision-project-five.vercel.app/"
 ---

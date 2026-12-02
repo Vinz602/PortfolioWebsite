@@ -6,7 +6,7 @@ category: "Computer Vision"
 tags: ["Python", "PyTorch", "ConvNeXt", "Medical AI", "Streamlit", "Deep Learning", "Healthcare"]
 date: "2024-12-01"
 featured: true
-image: "/images/projects/placeholder.svg"
+image: "/images/projects/xray-disease-classification.jpg"
 githubUrl: "https://github.com/Vinz602/AOL_AI"
 ---
 

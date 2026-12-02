@@ -6,7 +6,7 @@ category: "Deep Learning"
 tags: ["Python", "NumPy", "Neural Networks", "Backpropagation", "Mathematics", "From Scratch"]
 date: "2024-08-20"
 featured: false
-image: "/images/projects/placeholder.svg"
+image: "/images/projects/neural-network-from-scratch.jpg"
 githubUrl: "https://github.com/Vinz602/NeuralNetworkFromScratch"
 ---
 

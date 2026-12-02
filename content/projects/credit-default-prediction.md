@@ -6,7 +6,7 @@ category: "Data Analysis"
 tags: ["Python", "Scikit-learn", "Gradient Boosting", "Imbalanced Learning", "Feature Engineering", "Risk Analysis"]
 date: "2024-09-15"
 featured: true
-image: "/images/projects/placeholder.svg"
+image: "/images/projects/credit-default-prediction.jpg"
 githubUrl: "https://github.com/Vinz602/DS-CreditDefaultPrediction"
 ---
 

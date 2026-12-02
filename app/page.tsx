@@ -12,7 +12,7 @@ export default function HomePage() {
       <section className={styles.hero}>
         <div className="container">
           <h1 className={styles.heroTitle}>
-            Machine Learning <span className={styles.highlight}>Portfolio</span>
+            Vincent Christian Atmadjaya <span className={styles.highlight}>Portfolio</span>
           </h1>
           <p className={styles.heroDescription}>
             Explore cutting-edge machine learning projects spanning computer vision, 

@@ -8,7 +8,10 @@
   font-size: var(--font-size-5xl);
   font-weight: 800;
   margin-bottom: var(--spacing-lg);
-  line-height: 1.1;
+  line-height: 1.15;
+  max-width: 16em;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 @media (max-width: 767px) {

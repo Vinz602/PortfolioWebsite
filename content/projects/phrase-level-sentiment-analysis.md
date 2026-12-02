@@ -6,7 +6,7 @@ category: "NLP"
 tags: ["Python", "NLP", "Sentiment Analysis", "Streamlit", "BERT", "Transformers", "Deep Learning"]
 date: "2024-11-20"
 featured: false
-image: "/images/projects/placeholder.svg"
+image: "/images/projects/phrase-level-sentiment-analysis.jpg"
 demoUrl: "https://phrase-level-sentiment-analysis.streamlit.app/Lets_Try"
 ---
 

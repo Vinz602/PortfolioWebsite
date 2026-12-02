@@ -6,7 +6,7 @@ category: "Data Analysis"
 tags: ["Python", "Scikit-learn", "Logistic Regression", "Random Forest", "Healthcare", "Classification"]
 date: "2024-07-10"
 featured: false
-image: "/images/projects/placeholder.svg"
+image: "/images/projects/heart-health-prediction.jpg"
 githubUrl: "https://github.com/Vinz602/HeartHealthPrediction"
 ---
 

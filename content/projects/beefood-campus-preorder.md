@@ -6,8 +6,9 @@ category: "Data Analysis"
 tags: ["React", "Node.js", "PostgreSQL", "Prisma", "WebSocket", "Full-Stack", "Vite", "Tailwind"]
 date: "2024-10-15"
 featured: true
-image: "/images/projects/placeholder.svg"
+image: "/images/projects/beefood-campus-preorder.jpg"
 githubUrl: "https://github.com/Vinz602/BeeFood"
+demoUrl: "https://my-project-bee-food.vercel.app/"
 ---
 
 ## Problem Statement
